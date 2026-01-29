@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nirmit Consultancy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 20px 40px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin-right: 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            background: #fff;
+            padding: 40px;
+            margin: 20px;
+            border-radius: 6px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #999;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        form label {
+            display: block;
+            margin-top: 15px;
+        }
+
+        form input, form textarea, form select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #2980b9;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nirmit Consultancy</h1>
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#fee">Fee</a></li>
+            <li><a href="#form">Form</a></li>
+            <li><a href="#consultant">Consultant Info</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Consultant – <strong>Kesava Moorthy J (MBA Finance)</strong><br>
+        We offer professional consultancy services like Food License, GST, Tax Filing and more at affordable prices.
+    </p>
+    <p>
+        All services are completed within 5 to 10 days. One of the fastest service providers in India.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Property Legal</h3>
+            <p>Legal verification of all documents.</p>
+        </div>
+
+        <div class="card">
+            <h3>Tax Filing</h3>
+            <p>All types of income tax filing.</p>
+        </div>
+
+        <div class="card">
+            <h3>Food License</h3>
+            <p>Licenses for restaurants, hotels and cafes.</p>
+        </div>
+
+        <div class="card">
+            <h3>GST Registration & Filing</h3>
+            <p>Monthly and quarterly GST services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Insurance</h3>
+            <p>Health, Vehicle and Term insurance services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mutual Funds</h3>
+            <p>Equity and mutual fund investments.</p>
+        </div>
+
+        <div class="card">
+            <h3>Aadhar Changes</h3>
+            <p>Address, phone number and email updates.</p>
+        </div>
+    </div>
+</section>
+
+<section id="fee">
+    <h2>Fee Details</h2>
+    <table>
+        <tr>
+            <th>Sr No</th>
+            <th>Service</th>
+            <th>Cost</th>
+            <th>Completion Time</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Property Legal</td>
+            <td>₹10,000</td>
+            <td>10–15 days</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Tax Filing</td>
+            <td>₹500</td>
+            <td>2–5 days</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Food License</td>
+            <td>₹500</td>
+            <td>3–5 days</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>GST Registration & Filing</td>
+            <td>₹500</td>
+            <td>10–15 days</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Insurance</td>
+            <td>₹500</td>
+            <td>3–5 days</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Mutual Funds</td>
+            <td>No Charges</td>
+            <td>2–3 days</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Aadhar Changes</td>
+            <td>₹500</td>
+            <td>5–10 days</td>
+        </tr>
+    </table>
+</section>
+
+<section id="form">
+    <h2>Service Request Form</h2>
+
+    <form action="https://formspree.io/f/mrekqogg" method="POST">
+        <label>Service</label>
+        <select name="service" required>
+            <option>Property Legal</option>
+            <option>Tax Filing</option>
+            <option>Food License</option>
+            <option>GST Registration & Filing</option>
+            <option>Insurance</option>
+            <option>Mutual Funds</option>
+            <option>Aadhar Changes</option>
+        </select>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Phone</label>
+        <input type="tel" name="phone" required>
+
+        <label>Message</label>
+        <textarea name="message" rows="5"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<section id="consultant">
+    <h2>Consultant Info</h2>
+    <p>
+        📞 9187372336 / 9741553965<br>
+        📧 nirmitconsultancy@gmail.com<br>
+        📍 7/76, 7th Cross, MV Extension,<br>
+        Govt Degree College Road, Hoskote – 562114
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Nirmit Consultancy. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
